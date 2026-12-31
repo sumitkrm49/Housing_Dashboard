@@ -1,0 +1,14 @@
+﻿City,State,Base FAR,Maximum FAR general,Maximum FAR TOD zone,Base is an assumption
+Delhi,Delhi,2,2,5,no
+Ghaziabad,Uttar Pradesh,1.5,5.25,5.25,no
+Meerut,Uttar Pradesh,1.5,5.25,5.25,no
+Hapur,Uttar Pradesh,1.5,3,3,no
+Noida,Uttar Pradesh,3,3.5,3.5,yes
+Greater Noida,Uttar Pradesh,3,3.5,3.5,yes
+Gurugram,Haryana,1.75,3,3.5,no
+Faridabad,Haryana,1.75,3,3.5,no
+Sonipat,Haryana,1.75,3,3.5,no
+Panipat,Haryana,1.75,3,3.5,no
+Rohtak,Haryana,1.75,3,3.5,no
+Bhiwadi,Rajasthan,2,2,,yes
+Alwar,Rajasthan,2,2,,yes

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="hi" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>टीओडी टूलकिट | एनसीआरपीबी अर्बन नॉलेज पोर्टल</title>
+<meta name="description" content="Score a station area, calculate TOD floor space, and compare project feasibility city by city.">
+<meta name="date" content="2026-12-29">
+<meta property="og:title" content="टीओडी टूलकिट"><meta property="og:description" content="Score a station area, calculate TOD floor space, and compare project feasibility city by city."><meta property="og:type" content="website">
+<link rel="alternate" hreflang="en" href="../tod-toolkit.html">
+<link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/portal.css">
+
+<script src="../assets/js/site-config.js"></script>
+<script src="../assets/js/theme.js"></script>
+</head>
+<body class="v-tod p-tod-toolkit" data-root="../">
+<a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
+<div id="review" class="review" hidden>समीक्षा संस्करण। यह पोर्टल स्वीकृति की प्रतीक्षा में है और अभी एनसीआरपीबी का आधिकारिक प्रकाशन नहीं है।</div>
+<div class="gov"><div class="wrap">
+  <span class="gov-id">आवासन और शहरी कार्य मंत्रालय, भारत सरकार</span>
+  <div class="gov-tools">
+    <a href="accessibility.html">स्क्रीन रीडर सहायता</a>
+    <span class="sizes" role="group" aria-label="अक्षर आकार"><button type="button" data-size="-1" aria-label="A− छोटे अक्षर">A−</button><button type="button" data-size="0" aria-label="A सामान्य अक्षर">A</button><button type="button" data-size="1" aria-label="A+ बड़े अक्षर">A+</button></span>
+    <button type="button" id="theme" aria-pressed="false">डार्क मोड</button>
+    <a class="lang" lang="en" href="../tod-toolkit.html">English</a>
+  </div>
+</div></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="../assets/img/icon.svg" alt="" width="44" height="44"><span><b>अर्बन नॉलेज पोर्टल</b><small>राष्ट्रीय राजधानी क्षेत्र योजना बोर्ड</small></span></a>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="nav">मेनू</button>
+  <nav id="nav" aria-label="मुख्य">
+    <a class="v-tod on" href="tod.html"><i></i>पारगमन-उन्मुख विकास</a><a class="v-lvc" href="lvc.html"><i></i>भूमि मूल्य अधिग्रहण</a><a class="v-dcr" href="dcr.html"><i></i>विकास नियंत्रण विनियम</a><a class="v-housing" href="housing.html"><i></i>किफ़ायती आवास</a>
+    <a href="compare.html">राज्यों की तुलना</a>
+    <a href="cases.html">केस अध्ययन</a>
+    <a href="region.html">क्षेत्र मानचित्र</a>
+    <a class="srch" href="search.html"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l5 5"/></svg>खोज</a>
+  </nav>
+</div></header>
+
+<div class="linebar"><div class="wrap">
+  <a class="lname" href="tod.html">पारगमन-उन्मुख विकास</a>
+  <ol class="stops"><li class=""><a href="tod.html"><i></i>परिचय</a></li><li class=""><a href="tod-dashboard.html"><i></i>डैशबोर्ड</a></li><li class="here"><a href="tod-toolkit.html" aria-current="page"><i></i>टूलकिट</a></li><li class=""><a href="tod-documents.html"><i></i>दस्तावेज़</a></li></ol>
+</div></div>
+<main id="main" tabindex="-1">
+
+
+<div class="phead"><div class="wrap"><h1>टीओडी स्टेशन क्षेत्र के उपकरण</h1><p class="lede">स्टेशन को अंक दें, फ़्लोर स्पेस निकालें, फिर जाँचें कि परियोजना लाभ में है या नहीं।</p></div></div>
+<section id="checklist" style="padding-top:0"><div class="wrap"><div class="prose"><h2>स्टेशन क्षेत्र जाँच सूची</h2><p>स्टेशन क्षेत्र में चलते हुए हर बिंदु अंकित करें। कुल अंक 100 हैं। &quot;अनिवार्य&quot; विशेषताओं के बिना क्षेत्र टीओडी नहीं माना जाता। शासन, चरणबद्धता और निगरानी अलग से देखी जाती हैं और उनके अंक नहीं हैं।<sup class="cite"><a href="references.html#check" title="National Capital Region Planning Board, TOD Checklist: Station Area Assessment">[3]</a></sup></p></div>
+<div class="tool" style="grid-template-columns:minmax(0,7fr) minmax(0,4fr)"><div id="ck"></div><div class="res" style="position:sticky;top:96px" aria-live="polite"><label class="f" for="stn">स्टेशन का नाम<input id="stn" type="text" maxlength="60"></label><p style="margin:18px 0 0">100 में से अंक</p><span class="big" id="cks">0</span><div id="ckb"></div><div id="ckn"></div><div class="btns" style="margin-top:18px"><button type="button" class="btn" id="ckcsv">CSV डाउनलोड करें</button><button type="button" class="btn" data-print>छापें</button></div></div></div></div></section>
+<section id="far" class="band"><div class="wrap"><div class="prose"><h2>टीओडी फ़्लोर स्पेस कैलकुलेटर</h2><p>भूखंड, सर्किल दर और कीमत मॉडल टीओडी दिशानिर्देशों के उदाहरण के अनुसार हैं।<sup class="cite"><a href="references.html#todg" title="National Capital Region Planning Board, Model Transit-Oriented Development Guidelines for NCR, Version 9.0 (draft for consultation)">[1]</a></sup></p></div><div class="tool"><div class="fields" id="farf"><label class="f" for="fa">भूखंड क्षेत्र, वर्ग मी<input id="fa" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="1000"></label><label class="f" for="fb">मूल एफएआर<input id="fb" type="number" inputmode="decimal" min="0" max="10" step="any" value="2"></label><label class="f" for="fu">टीओडी वृद्धि<input id="fu" type="number" inputmode="decimal" min="0" max="10" step="any" value="2"></label><label class="f" for="fp">उपयोग किया गया ख़रीद योग्य एफएआर<input id="fp" type="number" inputmode="decimal" min="0" max="10" step="any" value="1"></label><label class="f" for="ft">टीडीआर से लिया एफएआर<input id="ft" type="number" inputmode="decimal" min="0" max="10" step="any" value="0.5"></label><label class="f" for="fr">टीडीआर रूपांतरण, प्रति प्रमाणपत्र इकाइयाँ<input id="fr" type="number" inputmode="decimal" min="1" max="4" step="any" value="2"></label><label class="f" for="fc">सर्किल दर, ₹ प्रति वर्ग मी<input id="fc" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="60000"></label><label class="f" for="fd">ख़रीद योग्य एफएआर की कीमत, सर्किल दर का %<input id="fd" type="number" inputmode="decimal" min="0" max="100" step="any" value="25"></label><label class="f" for="fk">बाहर का पार्किंग मानक, ईसीएस प्रति 100 वर्ग मी<input id="fk" type="number" inputmode="decimal" min="0" max="10" step="any" value="1.3"></label></div><div class="res" id="faro" style="background:var(--panel)" aria-live="polite"></div></div></div></section>
+<section id="feasibility"><div class="wrap split"><div class="prose"><h2>व्यवहार्यता डैशबोर्ड</h2><p>एनसीआर का कोई शहर और स्टेशन से दूरी चुनें। भूमि मूल्य, सर्किल दर और वैधानिक शुल्क अपने आप भरते हैं और आप उन्हें बदल सकते हैं। डैशबोर्ड सामान्य नियम, राज्य के टीओडी नियम और मॉडल टीओडी पैकेज में विकासकर्ता के मार्जिन की तुलना करता है। यह अभी अंग्रेज़ी में है।<sup class="cite"><a href="references.html#dash" title="National Capital Region Planning Board, ToD vs Non-ToD Feasibility Dashboard, V4.3">[4]</a></sup></p><a class="btn fill" href="../tod-feasibility.html">व्यवहार्यता डैशबोर्ड खोलें</a></div>
+<div><h3>प्रारूप और मार्गदर्शिकाएँ</h3><ul class="doclist"><li><div><h3><a href="../assets/docs/Model_TOD_Guidelines_for_NCR_v9.0.pdf">एनसीआर के लिए मॉडल टीओडी दिशानिर्देश, संस्करण 9.0</a></h3><p>The transit zone, node types, demand and supply measures, floor space, SPV and SDAP. 17 sections, 4 annexures. Draft for consultation.</p></div><span class="meta">पीडीएफ, 575 केबी</span></li><li><div><h3><a href="../assets/docs/Model_LVC_Guidelines_for_NCR_v5.0.pdf">मॉडल एलवीसी दिशानिर्देश, संस्करण 5.0</a></h3><p>Impact fee and betterment levy by distance and year, the Transit Development Fund, a rate card and a draft Government Order.</p></div><span class="meta">पीडीएफ, 438 केबी</span></li><li><div><h3><a href="../assets/docs/TOD_Checklist_for_Station_Area.pdf">स्टेशन क्षेत्र के लिए टीओडी जाँच सूची</a></h3><p>Scores a station area out of 100 across 7 categories and 20 features.</p></div><span class="meta">पीडीएफ, 314 केबी</span></li><li><div><h3><a href="tod-toolkit.html#delin">पारगमन क्षेत्र का सीमांकन, चरण दर चरण</a></h3></div></li></ul></div></div></section>
+<section id="delin" class="band"><div class="wrap"><h2>पारगमन क्षेत्र का सीमांकन, चरण दर चरण</h2><ol class="seq two"><li>स्टेशन का केंद्र बिंदु अंकित करें। क्षेत्र यहीं से मापा जाता है।</li><li>पुष्टि करें कि स्टेशन न्यूनतम ट्रांज़िट मानक पूरा करता है, या उस तक पहुँचने का वित्तपोषित कार्यक्रम है।</li><li>पैदल क्षेत्र खींचें: 500 से 800 मी, वास्तविक सड़कों पर 10 से 12 मिनट की पैदल दूरी से जाँचा हुआ।</li><li>किनारे को सड़कों, रेल लाइनों, नालों, जलाशयों और राजस्व सीमाओं के अनुसार समायोजित करें।</li><li>संरक्षित भूमि हटाएँ: विरासत, पर्यावरण-संवेदी क्षेत्र, बाढ़ मैदान, वन, रक्षा और हवाई अड्डा प्रतिबंध।</li><li>नोड को प्रकार A, B, C या D में रखें।</li><li>फीडर और मूल्य अधिग्रहण के लिए लगभग 0.8 से 2 किमी की प्रभाव पट्टी अंकित करें।</li><li>क्षेत्र को मास्टर या विकास योजना में शामिल करें और अधिसूचित करें।</li></ol><p class="src">मॉडल टीओडी दिशानिर्देशों के खंड 6 पर आधारित।<sup class="cite"><a href="references.html#todg" title="National Capital Region Planning Board, Model Transit-Oriented Development Guidelines for NCR, Version 9.0 (draft for consultation)">[1]</a></sup></p><p><a class="btn fill" href="tod-documents.html">अगला पड़ाव: दस्तावेज़</a></p></div></section><script type="application/json" id="d-check">[{"cat":"Transit and mobility core","w":30,"items":[{"n":"Transit at the core","tier":"N","subs":[["High-capacity, frequent and reliable transit service",10]]},{"n":"Station as a mobility hub","tier":"C","subs":[["Designated bays for bus, feeder, IPT, cab, cycle and park-and-ride",1.5],["Seamless transfer between railway, RRTS, metro and ISBT",1.5],["Connectors to both sides of the arterial road",1],["Integrated fare and real-time information",1],["Universal access at the station",1]]},{"n":"First and last mile","tier":"C","subs":[["Continuous, segregated walking and cycling network",2],["Organised feeder bus services",2],["Regulated IPT and shared mobility stands",2]]},{"n":"Limited car dependency","tier":"N","subs":[["Driveway and kerb-cut management with traffic calming",2.5],["Market-rate parking pricing",2.5],["Parking caps in place of minimums",3]]}]},{"cat":"Walkability, urban form and public realm","w":25,"items":[{"n":"Walkable catchment","tier":"N","subs":[["Zone drawn on walking distance, 500–800 m",2.5],["Daily needs within walking distance",2.5]]},{"n":"High-quality pedestrian network","tier":"C","subs":[["Complete streets with continuous footpaths",1.5],["Shaded footpaths with places to rest",1],["Barrier-free, unencroached footpaths",1.5]]},{"n":"Fine-grained street network","tier":"C","subs":[["Short blocks",2],["Several direct routes, no missing links",2]]},{"n":"Universal accessibility","tier":"C","subs":[["Accessible, continuous paths from origin to destination",2]]},{"n":"Public realm and active ground floors","tier":"C","subs":[["Active, permeable frontages",1.5],["Nearby, well-used plazas and parks",1.5],["Designated vending and evening activity",1]]},{"n":"Safety and security","tier":"C","subs":[["Street lighting and natural surveillance",1],["Safe pedestrian crossings",1],["Design for women, children and vulnerable users",1]]},{"n":"Green and climate-resilient design","tier":"C","subs":[["Tree cover and water-sensitive design",2],["Green-rated, low-carbon buildings",1]]}]},{"cat":"Land use, density and built form","w":20,"items":[{"n":"Mixed land use","tier":"N","subs":[["Uses mixed within blocks and buildings",5],["Balanced mix that stays active all day",5]]},{"n":"Transit-linked density and FAR","tier":"N","subs":[["TOD regulations and zoning notified",6],["Density accommodated within the zone",4]]}]},{"cat":"Housing and social equity","w":5,"items":[{"n":"Affordable housing","tier":"N","subs":[["Affordable homes for ownership",2.5],["Affordable homes for rent",2.5]]}]},{"cat":"Fiscal instruments and value capture","w":20,"items":[{"n":"Incentive to build inside the zone","tier":"N","subs":[["Full incentive package inside the zone",7]]},{"n":"Phased land value capture","tier":"C","subs":[["Light, deferred charge inside; full rate in the influence belt",3.5],["Ring-fenced Transit Development Fund",2.5],["Monitoring of land-value rise",1]]},{"n":"Government as catalyst","tier":"C","subs":[["Vacant government land used to start development",3],["Redevelopment through plot amalgamation",3]]}]}]</script>
+
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div class="fid"><b>राष्ट्रीय राजधानी क्षेत्र योजना बोर्ड</b><p>आवासन और शहरी कार्य मंत्रालय, भारत सरकार</p><p><a href="https://ncrpb.nic.in/" rel="noopener">ncrpb.nic.in</a></p></div>
+    <div><h2>ज्ञान क्षेत्र</h2><ul><li><a href="tod.html">पारगमन-उन्मुख विकास</a></li><li><a href="lvc.html">भूमि मूल्य अधिग्रहण</a></li><li><a href="dcr.html">विकास नियंत्रण विनियम</a></li><li><a href="housing.html">किफ़ायती आवास</a></li></ul></div>
+    <div><h2>पोर्टल का उपयोग</h2><ul><li><a href="compare.html">राज्यों की तुलना</a></li><li><a href="cases.html">केस अध्ययन</a></li><li><a href="region.html">क्षेत्र मानचित्र</a></li><li><a href="glossary.html">शब्दावली</a></li><li><a href="references.html">संदर्भ</a></li><li><a href="data.html">मुक्त डेटा</a></li></ul></div>
+    <div><h2>परिचय और नीतियाँ</h2><ul><li><a href="about.html">पोर्टल के बारे में</a></li><li><a href="accessibility.html">सुगम्यता वक्तव्य</a></li><li><a href="privacy.html">गोपनीयता नीति</a></li><li><a href="terms.html">शर्तें, कॉपीराइट और लिंक</a></li><li><a href="content-policy.html">सामग्री और समीक्षा नीति</a></li><li><a href="feedback.html">प्रतिक्रिया और संपर्क</a></li><li><a href="sitemap.html">साइटमैप</a></li></ul></div>
+  </div>
+  <p class="fnote">सामग्री का स्वामित्व और रखरखाव राष्ट्रीय राजधानी क्षेत्र योजना बोर्ड के पास है। अंतिम अद्यतन: <time datetime="2026-12-29">29 दिसंबर 2026</time>. स्टेशन क्षेत्रों और शहरों के चित्र चित्रण हैं, फ़ोटोग्राफ़ नहीं।</p>
+</div></footer>
+<script src="../assets/js/hi.js"></script>
+<script src="../assets/js/portal.js"></script>
+<script src="../assets/js/charts.js"></script>
+<script src="../assets/js/tools.js"></script>
+</body></html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="hi" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>आवास टूलकिट | एनसीआरपीबी अर्बन नॉलेज पोर्टल</title>
+<meta name="description" content="Check PMAY-U 2.0 eligibility, find the home price a household can afford, and test an affordable housing project.">
+<meta name="date" content="2026-12-29">
+<meta property="og:title" content="आवास टूलकिट"><meta property="og:description" content="Check PMAY-U 2.0 eligibility, find the home price a household can afford, and test an affordable housing project."><meta property="og:type" content="website">
+<link rel="alternate" hreflang="en" href="../housing-toolkit.html">
+<link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/portal.css">
+
+<script src="../assets/js/site-config.js"></script>
+<script src="../assets/js/theme.js"></script>
+</head>
+<body class="v-housing p-housing-toolkit" data-root="../">
+<a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
+<div id="review" class="review" hidden>समीक्षा संस्करण। यह पोर्टल स्वीकृति की प्रतीक्षा में है और अभी एनसीआरपीबी का आधिकारिक प्रकाशन नहीं है।</div>
+<div class="gov"><div class="wrap">
+  <span class="gov-id">आवासन और शहरी कार्य मंत्रालय, भारत सरकार</span>
+  <div class="gov-tools">
+    <a href="accessibility.html">स्क्रीन रीडर सहायता</a>
+    <span class="sizes" role="group" aria-label="अक्षर आकार"><button type="button" data-size="-1" aria-label="A− छोटे अक्षर">A−</button><button type="button" data-size="0" aria-label="A सामान्य अक्षर">A</button><button type="button" data-size="1" aria-label="A+ बड़े अक्षर">A+</button></span>
+    <button type="button" id="theme" aria-pressed="false">डार्क मोड</button>
+    <a class="lang" lang="en" href="../housing-toolkit.html">English</a>
+  </div>
+</div></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="../assets/img/icon.svg" alt="" width="44" height="44"><span><b>अर्बन नॉलेज पोर्टल</b><small>राष्ट्रीय राजधानी क्षेत्र योजना बोर्ड</small></span></a>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="nav">मेनू</button>
+  <nav id="nav" aria-label="मुख्य">
+    <a class="v-tod" href="tod.html"><i></i>पारगमन-उन्मुख विकास</a><a class="v-lvc" href="lvc.html"><i></i>भूमि मूल्य अधिग्रहण</a><a class="v-dcr" href="dcr.html"><i></i>विकास नियंत्रण विनियम</a><a class="v-housing on" href="housing.html"><i></i>किफ़ायती आवास</a>
+    <a href="compare.html">राज्यों की तुलना</a>
+    <a href="cases.html">केस अध्ययन</a>
+    <a href="region.html">क्षेत्र मानचित्र</a>
+    <a class="srch" href="search.html"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l5 5"/></svg>खोज</a>
+  </nav>
+</div></header>
+
+<div class="linebar"><div class="wrap">
+  <a class="lname" href="housing.html">किफ़ायती आवास</a>
+  <ol class="stops"><li class=""><a href="housing.html"><i></i>परिचय</a></li><li class=""><a href="housing-dashboard.html"><i></i>डैशबोर्ड</a></li><li class="here"><a href="housing-toolkit.html" aria-current="page"><i></i>टूलकिट</a></li><li class=""><a href="housing-documents.html"><i></i>दस्तावेज़</a></li></ol>
+</div></div>
+<main id="main" tabindex="-1">
+
+
+<div class="phead"><div class="wrap"><h1>किफ़ायती आवास के उपकरण</h1><p class="lede">तीन त्वरित जाँच: कौन पात्र है, वह कितना ख़र्च कर सकता है, और क्या परियोजना यह दे सकती है।</p></div></div>
+<section id="eligible" style="padding-top:0"><div class="wrap"><h2>पीएमएवाई-यू 2.0 पात्रता जाँच</h2><div class="tool" style="margin-top:18px"><div class="fields" id="elf"><label class="f" for="hi">परिवार की वार्षिक आय, ₹<input id="hi" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="280000"></label><label class="f" for="ho">क्या परिवार में किसी के पास भारत में पक्का घर है?<select id="ho"><option value="0">नहीं</option><option value="1">हाँ</option></select></label><label class="f" for="hb">पिछले 20 वर्षों में किसी आवास योजना का लाभ लिया है?<select id="hb"><option value="0">नहीं</option><option value="1">हाँ</option></select></label></div><div class="res" id="elo" aria-live="polite"></div></div><p class="src">केवल मार्गदर्शन के लिए। पात्रता का निर्णय नगर निकाय करता है।<sup class="cite"><a href="references.html#pmayg" title="Ministry of Housing and Urban Affairs, Operational Guidelines of PMAY-U 2.0">[20]</a><a href="references.html#pmayi" title="Press Information Bureau, PMAY-U 2.0 components and income criteria (background note)">[23]</a></sup></p></div></section>
+<section id="afford" class="band"><div class="wrap"><h2>परिवार कितना ख़र्च कर सकता है</h2><div class="tool" style="margin-top:18px"><div class="fields" id="aff"><label class="f" for="am">परिवार की मासिक आय, ₹<input id="am" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="40000"></label><label class="f" for="as">किस्त के लिए आय का हिस्सा, %<input id="as" type="number" inputmode="decimal" min="1" max="80" step="any" value="30"></label><label class="f" for="ar">ऋण पर ब्याज, % प्रति वर्ष<input id="ar" type="number" inputmode="decimal" min="0" max="30" step="any" value="8.5"></label><label class="f" for="at">ऋण अवधि, वर्ष<input id="at" type="number" inputmode="decimal" min="1" max="40" step="any" value="20"></label><label class="f" for="ad">अपनी बचत, ₹<input id="ad" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="200000"></label><label class="f" for="az">घर का आकार, वर्ग मी कारपेट क्षेत्र<input id="az" type="number" inputmode="decimal" min="10" max="300" step="any" value="45"></label></div><div class="res" id="affo" style="background:var(--panel)" aria-live="polite"></div></div></div></section>
+<section id="viable"><div class="wrap"><h2>किफ़ायती घरों के साथ परियोजना की व्यवहार्यता</h2><p class="prose" style="margin-top:8px">एक ही परियोजना की तुलना, ख़रीद योग्य फ़्लोर स्पेस पर रियायत के साथ और उसके बिना। सभी मान उदाहरण हैं; अपने मान भरें।</p><div class="tool"><div class="fields" id="vif"><label class="f" for="va">भूखंड क्षेत्र, वर्ग मी<input id="va" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="10000"></label><label class="f" for="vb">मूल एफएआर, निःशुल्क<input id="vb" type="number" inputmode="decimal" min="0" max="10" step="any" value="2"></label><label class="f" for="vf">निर्मित कुल एफएआर<input id="vf" type="number" inputmode="decimal" min="0.1" max="12" step="any" value="4"></label><label class="f" for="vs">फ़्लोर एरिया में किफ़ायती हिस्सा, %<input id="vs" type="number" inputmode="decimal" min="0" max="100" step="any" value="15"></label><label class="f" for="vl">भूमि की कीमत, ₹ प्रति वर्ग मी भूखंड<input id="vl" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="40000"></label><label class="f" for="vc">सर्किल दर, ₹ प्रति वर्ग मी<input id="vc" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="30000"></label><label class="f" for="vk">निर्माण, ₹ प्रति वर्ग मी<input id="vk" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="32000"></label><label class="f" for="vm">बाज़ार बिक्री मूल्य, ₹ प्रति वर्ग मी<input id="vm" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="70000"></label><label class="f" for="vp">किफ़ायती बिक्री मूल्य, ₹ प्रति वर्ग मी<input id="vp" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="35000"></label><label class="f" for="vo">वित्त, विपणन और ऊपरी ख़र्च, लागत का %<input id="vo" type="number" inputmode="decimal" min="0" max="100" step="any" value="20"></label></div><div class="res" id="vio" aria-live="polite"></div></div><p class="src">पैकेज के बिना अतिरिक्त फ़्लोर स्पेस की कीमत सर्किल दर का 40% मानी गई है। पैकेज के साथ यह 25% है, और किफ़ायती हिस्से के लिए उसकी आधी। कर और बिक्री की गति शामिल नहीं हैं।<sup class="cite"><a href="references.html#todg" title="National Capital Region Planning Board, Model Transit-Oriented Development Guidelines for NCR, Version 9.0 (draft for consultation)">[1]</a></sup></p><p><a class="btn fill" href="housing-documents.html">अगला पड़ाव: दस्तावेज़</a></p></div></section>
+
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div class="fid"><b>राष्ट्रीय राजधानी क्षेत्र योजना बोर्ड</b><p>आवासन और शहरी कार्य मंत्रालय, भारत सरकार</p><p><a href="https://ncrpb.nic.in/" rel="noopener">ncrpb.nic.in</a></p></div>
+    <div><h2>ज्ञान क्षेत्र</h2><ul><li><a href="tod.html">पारगमन-उन्मुख विकास</a></li><li><a href="lvc.html">भूमि मूल्य अधिग्रहण</a></li><li><a href="dcr.html">विकास नियंत्रण विनियम</a></li><li><a href="housing.html">किफ़ायती आवास</a></li></ul></div>
+    <div><h2>पोर्टल का उपयोग</h2><ul><li><a href="compare.html">राज्यों की तुलना</a></li><li><a href="cases.html">केस अध्ययन</a></li><li><a href="region.html">क्षेत्र मानचित्र</a></li><li><a href="glossary.html">शब्दावली</a></li><li><a href="references.html">संदर्भ</a></li><li><a href="data.html">मुक्त डेटा</a></li></ul></div>
+    <div><h2>परिचय और नीतियाँ</h2><ul><li><a href="about.html">पोर्टल के बारे में</a></li><li><a href="accessibility.html">सुगम्यता वक्तव्य</a></li><li><a href="privacy.html">गोपनीयता नीति</a></li><li><a href="terms.html">शर्तें, कॉपीराइट और लिंक</a></li><li><a href="content-policy.html">सामग्री और समीक्षा नीति</a></li><li><a href="feedback.html">प्रतिक्रिया और संपर्क</a></li><li><a href="sitemap.html">साइटमैप</a></li></ul></div>
+  </div>
+  <p class="fnote">सामग्री का स्वामित्व और रखरखाव राष्ट्रीय राजधानी क्षेत्र योजना बोर्ड के पास है। अंतिम अद्यतन: <time datetime="2026-12-29">29 दिसंबर 2026</time>. स्टेशन क्षेत्रों और शहरों के चित्र चित्रण हैं, फ़ोटोग्राफ़ नहीं।</p>
+</div></footer>
+<script src="../assets/js/hi.js"></script>
+<script src="../assets/js/portal.js"></script>
+<script src="../assets/js/charts.js"></script>
+<script src="../assets/js/tools.js"></script>
+</body></html>

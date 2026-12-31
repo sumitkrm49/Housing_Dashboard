@@ -1,0 +1,41 @@
+﻿Category,Feature,Tier,Item,Weight
+Transit and mobility core,Transit at the core,Non-negotiable,"High-capacity, frequent and reliable transit service",10
+Transit and mobility core,Station as a mobility hub,Critical,"Designated bays for bus, feeder, IPT, cab, cycle and park-and-ride",1.5
+Transit and mobility core,Station as a mobility hub,Critical,"Seamless transfer between railway, RRTS, metro and ISBT",1.5
+Transit and mobility core,Station as a mobility hub,Critical,Connectors to both sides of the arterial road,1
+Transit and mobility core,Station as a mobility hub,Critical,Integrated fare and real-time information,1
+Transit and mobility core,Station as a mobility hub,Critical,Universal access at the station,1
+Transit and mobility core,First and last mile,Critical,"Continuous, segregated walking and cycling network",2
+Transit and mobility core,First and last mile,Critical,Organised feeder bus services,2
+Transit and mobility core,First and last mile,Critical,Regulated IPT and shared mobility stands,2
+Transit and mobility core,Limited car dependency,Non-negotiable,Driveway and kerb-cut management with traffic calming,2.5
+Transit and mobility core,Limited car dependency,Non-negotiable,Market-rate parking pricing,2.5
+Transit and mobility core,Limited car dependency,Non-negotiable,Parking caps in place of minimums,3
+"Walkability, urban form and public realm",Walkable catchment,Non-negotiable,"Zone drawn on walking distance, 500–800 m",2.5
+"Walkability, urban form and public realm",Walkable catchment,Non-negotiable,Daily needs within walking distance,2.5
+"Walkability, urban form and public realm",High-quality pedestrian network,Critical,Complete streets with continuous footpaths,1.5
+"Walkability, urban form and public realm",High-quality pedestrian network,Critical,Shaded footpaths with places to rest,1
+"Walkability, urban form and public realm",High-quality pedestrian network,Critical,"Barrier-free, unencroached footpaths",1.5
+"Walkability, urban form and public realm",Fine-grained street network,Critical,Short blocks,2
+"Walkability, urban form and public realm",Fine-grained street network,Critical,"Several direct routes, no missing links",2
+"Walkability, urban form and public realm",Universal accessibility,Critical,"Accessible, continuous paths from origin to destination",2
+"Walkability, urban form and public realm",Public realm and active ground floors,Critical,"Active, permeable frontages",1.5
+"Walkability, urban form and public realm",Public realm and active ground floors,Critical,"Nearby, well-used plazas and parks",1.5
+"Walkability, urban form and public realm",Public realm and active ground floors,Critical,Designated vending and evening activity,1
+"Walkability, urban form and public realm",Safety and security,Critical,Street lighting and natural surveillance,1
+"Walkability, urban form and public realm",Safety and security,Critical,Safe pedestrian crossings,1
+"Walkability, urban form and public realm",Safety and security,Critical,"Design for women, children and vulnerable users",1
+"Walkability, urban form and public realm",Green and climate-resilient design,Critical,Tree cover and water-sensitive design,2
+"Walkability, urban form and public realm",Green and climate-resilient design,Critical,"Green-rated, low-carbon buildings",1
+"Land use, density and built form",Mixed land use,Non-negotiable,Uses mixed within blocks and buildings,5
+"Land use, density and built form",Mixed land use,Non-negotiable,Balanced mix that stays active all day,5
+"Land use, density and built form",Transit-linked density and FAR,Non-negotiable,TOD regulations and zoning notified,6
+"Land use, density and built form",Transit-linked density and FAR,Non-negotiable,Density accommodated within the zone,4
+Housing and social equity,Affordable housing,Non-negotiable,Affordable homes for ownership,2.5
+Housing and social equity,Affordable housing,Non-negotiable,Affordable homes for rent,2.5
+Fiscal instruments and value capture,Incentive to build inside the zone,Non-negotiable,Full incentive package inside the zone,7
+Fiscal instruments and value capture,Phased land value capture,Critical,"Light, deferred charge inside; full rate in the influence belt",3.5
+Fiscal instruments and value capture,Phased land value capture,Critical,Ring-fenced Transit Development Fund,2.5
+Fiscal instruments and value capture,Phased land value capture,Critical,Monitoring of land-value rise,1
+Fiscal instruments and value capture,Government as catalyst,Critical,Vacant government land used to start development,3
+Fiscal instruments and value capture,Government as catalyst,Critical,Redevelopment through plot amalgamation,3

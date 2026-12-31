@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="hi" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>एलवीसी टूलकिट | एनसीआरपीबी अर्बन नॉलेज पोर्टल</title>
+<meta name="description" content="Estimate the impact fee and betterment cess on a property by distance from the station and year.">
+<meta name="date" content="2026-12-29">
+<meta property="og:title" content="एलवीसी टूलकिट"><meta property="og:description" content="Estimate the impact fee and betterment cess on a property by distance from the station and year."><meta property="og:type" content="website">
+<link rel="alternate" hreflang="en" href="../lvc-toolkit.html">
+<link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/portal.css">
+
+<script src="../assets/js/site-config.js"></script>
+<script src="../assets/js/theme.js"></script>
+</head>
+<body class="v-lvc p-lvc-toolkit" data-root="../">
+<a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
+<div id="review" class="review" hidden>समीक्षा संस्करण। यह पोर्टल स्वीकृति की प्रतीक्षा में है और अभी एनसीआरपीबी का आधिकारिक प्रकाशन नहीं है।</div>
+<div class="gov"><div class="wrap">
+  <span class="gov-id">आवासन और शहरी कार्य मंत्रालय, भारत सरकार</span>
+  <div class="gov-tools">
+    <a href="accessibility.html">स्क्रीन रीडर सहायता</a>
+    <span class="sizes" role="group" aria-label="अक्षर आकार"><button type="button" data-size="-1" aria-label="A− छोटे अक्षर">A−</button><button type="button" data-size="0" aria-label="A सामान्य अक्षर">A</button><button type="button" data-size="1" aria-label="A+ बड़े अक्षर">A+</button></span>
+    <button type="button" id="theme" aria-pressed="false">डार्क मोड</button>
+    <a class="lang" lang="en" href="../lvc-toolkit.html">English</a>
+  </div>
+</div></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="../assets/img/icon.svg" alt="" width="44" height="44"><span><b>अर्बन नॉलेज पोर्टल</b><small>राष्ट्रीय राजधानी क्षेत्र योजना बोर्ड</small></span></a>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="nav">मेनू</button>
+  <nav id="nav" aria-label="मुख्य">
+    <a class="v-tod" href="tod.html"><i></i>पारगमन-उन्मुख विकास</a><a class="v-lvc on" href="lvc.html"><i></i>भूमि मूल्य अधिग्रहण</a><a class="v-dcr" href="dcr.html"><i></i>विकास नियंत्रण विनियम</a><a class="v-housing" href="housing.html"><i></i>किफ़ायती आवास</a>
+    <a href="compare.html">राज्यों की तुलना</a>
+    <a href="cases.html">केस अध्ययन</a>
+    <a href="region.html">क्षेत्र मानचित्र</a>
+    <a class="srch" href="search.html"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l5 5"/></svg>खोज</a>
+  </nav>
+</div></header>
+
+<div class="linebar"><div class="wrap">
+  <a class="lname" href="lvc.html">भूमि मूल्य अधिग्रहण</a>
+  <ol class="stops"><li class=""><a href="lvc.html"><i></i>परिचय</a></li><li class=""><a href="lvc-dashboard.html"><i></i>डैशबोर्ड</a></li><li class="here"><a href="lvc-toolkit.html" aria-current="page"><i></i>टूलकिट</a></li><li class=""><a href="lvc-documents.html"><i></i>दस्तावेज़</a></li></ol>
+</div></div>
+<main id="main" tabindex="-1">
+
+
+<div class="phead"><div class="wrap"><h1>मूल्य अधिग्रहण अनुमानक</h1><p class="lede">देखें कि प्रस्तावित दरों पर कोई संपत्ति कितना देगी और धन कैसे बँटेगा।</p></div></div>
+<section style="padding-top:0"><div class="wrap"><div class="tool"><div class="fields" id="lvcf"><label class="f" for="lr">संपत्ति कहाँ है?<select id="lr"><option value="belt">प्रभाव पट्टी, 0.8–2 किमी</option><option value="zone">टीओडी क्षेत्र, 500–800 मी के भीतर</option><option value="out">2 किमी से बाहर</option></select></label>
+<label class="f" for="lk">संपत्ति किस प्रकार की है?<select id="lk"><option value="home">मौजूदा घर, स्वयं के रहने का</option><option value="com">मौजूदा व्यावसायिक, ख़ाली या अल्प-उपयोग</option><option value="new">नया विकास</option><option value="aff">नया किफ़ायती, मिश्रित उपयोग या आईटी विकास</option></select></label>
+<label class="f" for="lt">वार्षिक संपत्ति कर, ₹<input id="lt" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="12000"></label><label class="f" for="la">शुल्क योग्य नया फ़्लोर एरिया, वर्ग फुट<input id="la" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="10000"></label><label class="f" for="ly">अधिसूचना के बाद के वर्ष<input id="ly" type="number" inputmode="decimal" min="0" max="40" step="any" value="2"></label></div><div class="res" id="lvco" aria-live="polite"></div></div>
+<p class="src">टीओडी क्षेत्र में प्रभाव शुल्क केवल ख़रीदे गए फ़्लोर स्पेस पर लगता है, इसलिए वही क्षेत्र भरें। दरें सांकेतिक हैं और हर राज्य तय करेगा।<sup class="cite"><a href="references.html#lvcg" title="National Capital Region Planning Board, Model Land Value Capture (LVC) Guidelines, Version 5.0 (draft for consultation)">[2]</a></sup></p></div></section>
+<section class="band"><div class="wrap split even"><div><h2>अधिसूचना से पहले: आठ जाँच</h2><ol class="seq"><li>शुल्क और उपकर लगाने का विधिक अधिकार, विधि विभाग से पुष्ट</li><li>ट्रांज़िट परिचालक के लिए भूमि की पहचान और मुद्रीकरण योजना</li><li>इस कॉरिडोर के लिए भूमि मूल्य की वास्तविक वृद्धि का अनुमान</li><li>क्षेत्र के भीतर विकासकर्ता का मार्जिन बाहर से स्पष्ट रूप से बेहतर</li><li>सर्किल दर और बाज़ार मूल्य के अंतर का मापन</li><li>राजस्व हिस्से तय और एस्क्रो खाता चालू</li><li>धारा गिरवी रखने से पहले निवेशकों की रुचि की जाँच</li><li>भूमि बिक्री, टोल या उपयोगकर्ता शुल्क के साथ दोहरी गिनती नहीं</li></ol><p class="src">मॉडल एलवीसी दिशानिर्देश, अनुलग्नक C<sup class="cite"><a href="references.html#lvcg" title="National Capital Region Planning Board, Model Land Value Capture (LVC) Guidelines, Version 5.0 (draft for consultation)">[2]</a></sup></p></div>
+<div><h2>प्रारूप</h2><ul class="doclist"><li><div><h3><a href="../assets/docs/Model_LVC_Guidelines_for_NCR_v5.0.pdf#page=18">राज्य द्वारा भरी जाने वाली दर सूची</a></h3><p>अनुलग्नक B, पृष्ठ 18</p></div></li><li><div><h3><a href="../assets/docs/Model_LVC_Guidelines_for_NCR_v5.0.pdf#page=20">विभागवार उत्तरदायित्व तालिका</a></h3><p>अनुलग्नक D, पृष्ठ 20</p></div></li><li><div><h3><a href="../assets/docs/Model_LVC_Guidelines_for_NCR_v5.0.pdf#page=23">सरकारी आदेश का मसौदा</a></h3><p>पृष्ठ 23</p></div></li></ul><a class="btn fill" href="lvc-documents.html" style="margin-top:20px">अगला पड़ाव: दस्तावेज़</a></div></div></section>
+
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div class="fid"><b>राष्ट्रीय राजधानी क्षेत्र योजना बोर्ड</b><p>आवासन और शहरी कार्य मंत्रालय, भारत सरकार</p><p><a href="https://ncrpb.nic.in/" rel="noopener">ncrpb.nic.in</a></p></div>
+    <div><h2>ज्ञान क्षेत्र</h2><ul><li><a href="tod.html">पारगमन-उन्मुख विकास</a></li><li><a href="lvc.html">भूमि मूल्य अधिग्रहण</a></li><li><a href="dcr.html">विकास नियंत्रण विनियम</a></li><li><a href="housing.html">किफ़ायती आवास</a></li></ul></div>
+    <div><h2>पोर्टल का उपयोग</h2><ul><li><a href="compare.html">राज्यों की तुलना</a></li><li><a href="cases.html">केस अध्ययन</a></li><li><a href="region.html">क्षेत्र मानचित्र</a></li><li><a href="glossary.html">शब्दावली</a></li><li><a href="references.html">संदर्भ</a></li><li><a href="data.html">मुक्त डेटा</a></li></ul></div>
+    <div><h2>परिचय और नीतियाँ</h2><ul><li><a href="about.html">पोर्टल के बारे में</a></li><li><a href="accessibility.html">सुगम्यता वक्तव्य</a></li><li><a href="privacy.html">गोपनीयता नीति</a></li><li><a href="terms.html">शर्तें, कॉपीराइट और लिंक</a></li><li><a href="content-policy.html">सामग्री और समीक्षा नीति</a></li><li><a href="feedback.html">प्रतिक्रिया और संपर्क</a></li><li><a href="sitemap.html">साइटमैप</a></li></ul></div>
+  </div>
+  <p class="fnote">सामग्री का स्वामित्व और रखरखाव राष्ट्रीय राजधानी क्षेत्र योजना बोर्ड के पास है। अंतिम अद्यतन: <time datetime="2026-12-29">29 दिसंबर 2026</time>. स्टेशन क्षेत्रों और शहरों के चित्र चित्रण हैं, फ़ोटोग्राफ़ नहीं।</p>
+</div></footer>
+<script src="../assets/js/hi.js"></script>
+<script src="../assets/js/portal.js"></script>
+<script src="../assets/js/charts.js"></script>
+<script src="../assets/js/tools.js"></script>
+</body></html>
