@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>TOD toolkit | NCRPB Urban Knowledge Portal</title>
+<meta name="description" content="Score a station area, calculate TOD floor space, and compare project feasibility city by city.">
+<meta name="date" content="2026-12-29">
+<meta property="og:title" content="TOD toolkit"><meta property="og:description" content="Score a station area, calculate TOD floor space, and compare project feasibility city by city."><meta property="og:type" content="website">
+<link rel="alternate" hreflang="hi" href="hi/tod-toolkit.html">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/portal.css">
+
+<script src="assets/js/site-config.js"></script>
+<script src="assets/js/theme.js"></script>
+</head>
+<body class="v-tod p-tod-toolkit" data-root="">
+<a class="skip" href="#main">Skip to main content</a>
+<div id="review" class="review" hidden>Review build. This portal is awaiting approval and is not yet an official NCRPB publication.</div>
+<div class="gov"><div class="wrap">
+  <span class="gov-id">Ministry of Housing and Urban Affairs, Government of India</span>
+  <div class="gov-tools">
+    <a href="accessibility.html">Screen reader access</a>
+    <span class="sizes" role="group" aria-label="Text size"><button type="button" data-size="-1" aria-label="A− Smaller text">A−</button><button type="button" data-size="0" aria-label="A Normal text">A</button><button type="button" data-size="1" aria-label="A+ Larger text">A+</button></span>
+    <button type="button" id="theme" aria-pressed="false">Dark mode</button>
+    <a class="lang" lang="hi" href="hi/tod-toolkit.html">हिन्दी</a>
+  </div>
+</div></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/img/icon.svg" alt="" width="44" height="44"><span><b>Urban Knowledge Portal</b><small>National Capital Region Planning Board</small></span></a>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a class="v-tod on" href="tod.html"><i></i>Transit-Oriented Development</a><a class="v-lvc" href="lvc.html"><i></i>Land Value Capture</a><a class="v-dcr" href="dcr.html"><i></i>Development Control Regulations</a><a class="v-housing" href="housing.html"><i></i>Affordable Housing</a>
+    <a href="compare.html">Compare States</a>
+    <a href="cases.html">Case studies</a>
+    <a href="region.html">Region map</a>
+    <a class="srch" href="search.html"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l5 5"/></svg>Search</a>
+  </nav>
+</div></header>
+
+<div class="linebar"><div class="wrap">
+  <a class="lname" href="tod.html">Transit-Oriented Development</a>
+  <ol class="stops"><li class=""><a href="tod.html"><i></i>Primer</a></li><li class=""><a href="tod-dashboard.html"><i></i>Dashboard</a></li><li class="here"><a href="tod-toolkit.html" aria-current="page"><i></i>Toolkit</a></li><li class=""><a href="tod-documents.html"><i></i>Documents</a></li></ol>
+</div></div>
+<main id="main" tabindex="-1">
+
+
+<div class="phead"><div class="wrap"><h1>Tools for a TOD station area</h1><p class="lede">Score the station, work out the floor space, then test whether a project pays.</p></div></div>
+<section id="checklist" style="padding-top:0"><div class="wrap"><div class="prose"><h2>Station-area checklist</h2><p>Mark each item as you walk the station area. Scores add up to 100. Features marked non-negotiable must be in place for the area to count as TOD. Governance, phasing and monitoring are tracked separately and carry no score.<sup class="cite"><a href="references.html#check" title="National Capital Region Planning Board, TOD Checklist: Station Area Assessment">[3]</a></sup></p></div>
+<div class="tool" style="grid-template-columns:minmax(0,7fr) minmax(0,4fr)"><div id="ck"></div><div class="res" style="position:sticky;top:96px" aria-live="polite"><label class="f" for="stn">Station name<input id="stn" type="text" maxlength="60"></label><p style="margin:18px 0 0">Score out of 100</p><span class="big" id="cks">0</span><div id="ckb"></div><div id="ckn"></div><div class="btns" style="margin-top:18px"><button type="button" class="btn" id="ckcsv">Download as CSV</button><button type="button" class="btn" data-print>Print</button></div></div></div></div></section>
+<section id="far" class="band"><div class="wrap"><div class="prose"><h2>TOD floor space calculator</h2><p>The plot, circle rate and price follow the worked example in the Model TOD Guidelines.<sup class="cite"><a href="references.html#todg" title="National Capital Region Planning Board, Model Transit-Oriented Development Guidelines for NCR, Version 9.0 (draft for consultation)">[1]</a></sup></p></div><div class="tool"><div class="fields" id="farf"><label class="f" for="fa">Plot area, sq m<input id="fa" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="1000"></label><label class="f" for="fb">Base FAR<input id="fb" type="number" inputmode="decimal" min="0" max="10" step="any" value="2"></label><label class="f" for="fu">TOD uplift<input id="fu" type="number" inputmode="decimal" min="0" max="10" step="any" value="2"></label><label class="f" for="fp">Purchasable FAR used<input id="fp" type="number" inputmode="decimal" min="0" max="10" step="any" value="1"></label><label class="f" for="ft">FAR taken as TDR<input id="ft" type="number" inputmode="decimal" min="0" max="10" step="any" value="0.5"></label><label class="f" for="fr">TDR conversion, units per certificate<input id="fr" type="number" inputmode="decimal" min="1" max="4" step="any" value="2"></label><label class="f" for="fc">Circle rate, ₹ per sq m<input id="fc" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="60000"></label><label class="f" for="fd">Price of purchasable FAR, % of circle rate<input id="fd" type="number" inputmode="decimal" min="0" max="100" step="any" value="25"></label><label class="f" for="fk">Parking norm outside, ECS per 100 sq m<input id="fk" type="number" inputmode="decimal" min="0" max="10" step="any" value="1.3"></label></div><div class="res" id="faro" style="background:var(--panel)" aria-live="polite"></div></div></div></section>
+<section id="feasibility"><div class="wrap split"><div class="prose"><h2>Feasibility dashboard</h2><p>Pick an NCR city and a distance from the station. Land price, circle rate and statutory charges fill in, and you can change them. The dashboard compares developer margin under general rules, State TOD rules and the Model TOD package.<sup class="cite"><a href="references.html#dash" title="National Capital Region Planning Board, ToD vs Non-ToD Feasibility Dashboard, V4.3">[4]</a></sup></p><a class="btn fill" href="tod-feasibility.html">Open the feasibility dashboard</a></div>
+<div><h3>Templates and guides</h3><ul class="doclist"><li><div><h3><a href="assets/docs/Model_TOD_Guidelines_for_NCR_v9.0.pdf">Model TOD Guidelines for NCR, Version 9.0</a></h3><p>The transit zone, node types, demand and supply measures, floor space, SPV and SDAP. 17 sections, 4 annexures. Draft for consultation.</p></div><span class="meta">PDF, 575 KB</span></li><li><div><h3><a href="assets/docs/Model_LVC_Guidelines_for_NCR_v5.0.pdf">Model LVC Guidelines, Version 5.0</a></h3><p>Impact fee and betterment levy by distance and year, the Transit Development Fund, a rate card and a draft Government Order.</p></div><span class="meta">PDF, 438 KB</span></li><li><div><h3><a href="assets/docs/TOD_Checklist_for_Station_Area.pdf">TOD Checklist for Station Area</a></h3><p>Scores a station area out of 100 across 7 categories and 20 features.</p></div><span class="meta">PDF, 314 KB</span></li><li><div><h3><a href="tod-toolkit.html#delin">Drawing the transit zone, step by step</a></h3></div></li></ul></div></div></section>
+<section id="delin" class="band"><div class="wrap"><h2>Drawing the transit zone, step by step</h2><ol class="seq two"><li>Mark the centroid of the station. The zone is measured from here.</li><li>Confirm that the station meets the minimum transit standard, or has a funded programme to reach it.</li><li>Draw the walkable area: 500 to 800 m, checked as a 10 to 12 minute walk along real streets.</li><li>Adjust the edge to roads, rail lines, drains, water bodies and revenue boundaries.</li><li>Take out protected land: heritage, eco-sensitive zones, floodplains, forests, defence and airport restrictions.</li><li>Classify the node as type A, B, C or D.</li><li>Map the influence belt, from about 0.8 to 2 km, for feeders and value capture.</li><li>Incorporate the zone in the Master or Development Plan and notify it.</li></ol><p class="src">Based on section 6 of the Model TOD Guidelines.<sup class="cite"><a href="references.html#todg" title="National Capital Region Planning Board, Model Transit-Oriented Development Guidelines for NCR, Version 9.0 (draft for consultation)">[1]</a></sup></p><p><a class="btn fill" href="tod-documents.html">Next stop: Documents</a></p></div></section><script type="application/json" id="d-check">[{"cat":"Transit and mobility core","w":30,"items":[{"n":"Transit at the core","tier":"N","subs":[["High-capacity, frequent and reliable transit service",10]]},{"n":"Station as a mobility hub","tier":"C","subs":[["Designated bays for bus, feeder, IPT, cab, cycle and park-and-ride",1.5],["Seamless transfer between railway, RRTS, metro and ISBT",1.5],["Connectors to both sides of the arterial road",1],["Integrated fare and real-time information",1],["Universal access at the station",1]]},{"n":"First and last mile","tier":"C","subs":[["Continuous, segregated walking and cycling network",2],["Organised feeder bus services",2],["Regulated IPT and shared mobility stands",2]]},{"n":"Limited car dependency","tier":"N","subs":[["Driveway and kerb-cut management with traffic calming",2.5],["Market-rate parking pricing",2.5],["Parking caps in place of minimums",3]]}]},{"cat":"Walkability, urban form and public realm","w":25,"items":[{"n":"Walkable catchment","tier":"N","subs":[["Zone drawn on walking distance, 500–800 m",2.5],["Daily needs within walking distance",2.5]]},{"n":"High-quality pedestrian network","tier":"C","subs":[["Complete streets with continuous footpaths",1.5],["Shaded footpaths with places to rest",1],["Barrier-free, unencroached footpaths",1.5]]},{"n":"Fine-grained street network","tier":"C","subs":[["Short blocks",2],["Several direct routes, no missing links",2]]},{"n":"Universal accessibility","tier":"C","subs":[["Accessible, continuous paths from origin to destination",2]]},{"n":"Public realm and active ground floors","tier":"C","subs":[["Active, permeable frontages",1.5],["Nearby, well-used plazas and parks",1.5],["Designated vending and evening activity",1]]},{"n":"Safety and security","tier":"C","subs":[["Street lighting and natural surveillance",1],["Safe pedestrian crossings",1],["Design for women, children and vulnerable users",1]]},{"n":"Green and climate-resilient design","tier":"C","subs":[["Tree cover and water-sensitive design",2],["Green-rated, low-carbon buildings",1]]}]},{"cat":"Land use, density and built form","w":20,"items":[{"n":"Mixed land use","tier":"N","subs":[["Uses mixed within blocks and buildings",5],["Balanced mix that stays active all day",5]]},{"n":"Transit-linked density and FAR","tier":"N","subs":[["TOD regulations and zoning notified",6],["Density accommodated within the zone",4]]}]},{"cat":"Housing and social equity","w":5,"items":[{"n":"Affordable housing","tier":"N","subs":[["Affordable homes for ownership",2.5],["Affordable homes for rent",2.5]]}]},{"cat":"Fiscal instruments and value capture","w":20,"items":[{"n":"Incentive to build inside the zone","tier":"N","subs":[["Full incentive package inside the zone",7]]},{"n":"Phased land value capture","tier":"C","subs":[["Light, deferred charge inside; full rate in the influence belt",3.5],["Ring-fenced Transit Development Fund",2.5],["Monitoring of land-value rise",1]]},{"n":"Government as catalyst","tier":"C","subs":[["Vacant government land used to start development",3],["Redevelopment through plot amalgamation",3]]}]}]</script>
+
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div class="fid"><b>National Capital Region Planning Board</b><p>Ministry of Housing and Urban Affairs, Government of India</p><p><a href="https://ncrpb.nic.in/" rel="noopener">ncrpb.nic.in</a></p></div>
+    <div><h2>Knowledge areas</h2><ul><li><a href="tod.html">Transit-Oriented Development</a></li><li><a href="lvc.html">Land Value Capture</a></li><li><a href="dcr.html">Development Control Regulations</a></li><li><a href="housing.html">Affordable Housing</a></li></ul></div>
+    <div><h2>Use the portal</h2><ul><li><a href="compare.html">Compare States</a></li><li><a href="cases.html">Case studies</a></li><li><a href="region.html">Region map</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="references.html">References</a></li><li><a href="data.html">Open data</a></li></ul></div>
+    <div><h2>About and policies</h2><ul><li><a href="about.html">About the portal</a></li><li><a href="accessibility.html">Accessibility statement</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms, copyright and linking</a></li><li><a href="content-policy.html">Content and review policy</a></li><li><a href="feedback.html">Feedback and contact</a></li><li><a href="sitemap.html">Sitemap</a></li></ul></div>
+  </div>
+  <p class="fnote">Content is owned and maintained by the National Capital Region Planning Board. Last updated: <time datetime="2026-12-29">29 December 2026</time>. Pictures of station areas and cities are illustrations, not photographs.</p>
+</div></footer>
+
+<script src="assets/js/portal.js"></script>
+<script src="assets/js/charts.js"></script>
+<script src="assets/js/tools.js"></script>
+</body></html>

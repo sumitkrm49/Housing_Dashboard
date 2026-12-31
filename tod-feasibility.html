@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>TOD Feasibility Dashboard | NCRPB Urban Knowledge Portal</title><meta name="description" content="Compare developer margin under general rules, State TOD rules and the Model TOD package for NCR cities.">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/css/feasibility.css"><script src="assets/js/site-config.js"></script><script src="assets/js/theme.js"></script></head><body>
+<div id="review" class="review" hidden>Review build. This portal is awaiting approval and is not yet an official NCRPB publication.</div>
+<nav class="bk" aria-label="Portal"><div style="padding-inline:max(16px,4vw)"><div class="in"><a href="index.html">Urban Knowledge Portal</a><a href="tod.html">Transit-Oriented Development</a><a href="tod-toolkit.html">Toolkit</a></div></div></nav>
+
+
+<header class="top"><div style="padding-inline:max(16px,4vw)"><div class="in hd1"><div><h1>NCR ToD Development Feasibility Dashboard</h1><p>A comparative assessment of development potential, financial viability and statutory implications under General DCR, State ToD Regulations and the Model ToD Package.</p></div><button type="button" id="theme"></button></div></div></header>
+<main>
+<div class="band" style="padding-top:0"><div class="in app">
+<form id="form" autocomplete="off">
+ <fieldset><legend>Site</legend>
+  <label class="f" for="city"><span>City</span><select id="city"></select></label>
+  <label class="f" for="loc"><span>Locality</span><select id="loc"></select></label>
+  <div><div class="f" style="font-size:14px;font-weight:500;margin-bottom:4px" id="dl">Distance from the RRTS or metro station</div><div class="seg" id="dist" role="group" aria-labelledby="dl"></div></div>
+  <div id="note"></div>
+ </fieldset>
+ <fieldset><legend>Plot and use</legend>
+  <div class="seg" id="unit" role="group" aria-label="Unit of land area"><button type="button" data-u="m">Land in sq m</button><button type="button" data-u="y">Land in sq yards</button></div>
+  <div class="g2" id="plot"></div><p class="hint" id="com"></p>
+ </fieldset>
+ <fieldset><legend>Prices and circle rate</legend><div class="g2" id="price"></div><p class="hint" id="psrc"></p></fieldset>
+ <fieldset><legend>Statutory charges</legend><div class="g2" id="stat"></div></fieldset>
+ <details id="dRules"><summary>FAR, parking and approval</summary><div class="g2" id="rules"></div></details>
+ <details id="dCost"><summary>Construction and finance</summary><div class="g2" id="cost"></div></details>
+ <details id="dPack"><summary>Model ToD package settings</summary><div class="g2" id="pack"></div></details>
+ <div class="btns"><button type="button" id="reset">Reset this city</button><button type="button" id="copy">Copy results</button></div><p class="hint" id="said" aria-live="polite"></p>
+</form>
+<div class="rc"><section class="res" id="res" aria-label="Results">
+ <div class="ver" id="ver" aria-live="polite"></div>
+ <div class="seg" id="views" role="group" aria-label="Rules to show"></div>
+ <label class="f" for="bench"><span>Compare with</span><select id="bench"></select></label>
+ <div class="g3" id="bf"></div><p class="hint" id="bn" style="margin-top:-12px"></p>
+ <div id="body" style="display:grid;gap:26px"></div>
+</section>
+<div class="pair" id="info2" hidden><div><div class="hdr"><h2>What can be built on the same plot</h2><p>Taller means more floor area. The dark block below ground is parking.</p><div class="lg"><span><i style="background:var(--k1)"></i>Homes</span><span><i style="background:var(--k3)"></i>Institutional</span><span><i style="background:var(--k4)"></i>Shops and offices</span></div></div><div id="tw"></div><p class="hint" style="margin-top:10px">Illustration, with about 40% of the plot covered.</p></div>
+<div><div class="hdr"><h2>How far the rules reach</h2></div><div id="rg"></div></div>
+<div><div class="hdr"><h2>The project, step by step</h2></div><ol id="sp"></ol></div></div>
+</div>
+</div></div>
+
+<div id="info" hidden>
+<div class="band" style="background:var(--soft)"><div class="in"><div class="hdr"><h2>Who pays whom</h2><p id="wn"></p><div class="seg" id="views2" role="group" aria-label="Rules to show in the pictures" style="max-width:560px"></div></div><div id="wb"></div><p class="hint">The split between the metro or RRTS operator and local works follows the midpoint in the Model LVC Guidelines, applied to all three cases as in the dashboard.</p></div></div>
+<div class="band"><div class="in"><div><div class="hdr"><h2>Where ₹100 from the buyer goes</h2><p>Each coin is ₹1 of what buyers pay, with GST and stamp duty.</p></div><div id="cn"></div></div></div></div>
+</div>
+
+<div class="band"><div class="in" id="tables"></div></div>
+<div class="band" style="background:var(--soft)"><div class="in"><h2>Rules and sources for this site</h2><div class="two"><div><h3 id="rh"></h3><ul class="src" id="rl"></ul></div><div><h3>Model and limits</h3><ul class="src">
+<li>The formulas are those of the NCRPB ToD vs Non-ToD dashboard, V4.3 (22.12.2026). “Dashboard” beside a field means the value comes from there.</li>
+<li>“Published” values are from the sources listed for the site. “Estimated” values are ratios of the circle rate or home price in the dashboard. “Carried over” values are borrowed from the nearest dashboard city.</li>
+<li>Prices do not update by themselves. Check the circle rate for the exact plot with the Sub-Registrar.</li>
+<li>Margin is profit divided by sales. ToD passes when its margin reaches the non-ToD site’s margin plus the risk premium. A non-ToD site that makes a loss counts as zero. Every site is built to its maximum FAR, which can turn a low-price town into a loss.</li>
+<li>Model ToD package: free base FAR +2.0, total FAR up to 7.0, purchasable FAR and TDR up to 1.5 each, TDR 1:2, approval in 45 days, layout and permission fees waived (Model TOD Guidelines v5.0, Model LVC Guidelines v3.0).</li>
+<li>Income tax, licence fee, EWS/LIG share and the pace of sales are not modelled. Results are indicative and are not a valuation or a sanction.</li></ul></div></div></div></div>
+</main>
+<div class="dock"><span id="dk"></span><a href="#res">See results</a></div>
+
+<script src="assets/js/feasibility.js"></script></body></html>

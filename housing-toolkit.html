@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Housing toolkit | NCRPB Urban Knowledge Portal</title>
+<meta name="description" content="Check PMAY-U 2.0 eligibility, find the home price a household can afford, and test an affordable housing project.">
+<meta name="date" content="2026-12-29">
+<meta property="og:title" content="Housing toolkit"><meta property="og:description" content="Check PMAY-U 2.0 eligibility, find the home price a household can afford, and test an affordable housing project."><meta property="og:type" content="website">
+<link rel="alternate" hreflang="hi" href="hi/housing-toolkit.html">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/portal.css">
+
+<script src="assets/js/site-config.js"></script>
+<script src="assets/js/theme.js"></script>
+</head>
+<body class="v-housing p-housing-toolkit" data-root="">
+<a class="skip" href="#main">Skip to main content</a>
+<div id="review" class="review" hidden>Review build. This portal is awaiting approval and is not yet an official NCRPB publication.</div>
+<div class="gov"><div class="wrap">
+  <span class="gov-id">Ministry of Housing and Urban Affairs, Government of India</span>
+  <div class="gov-tools">
+    <a href="accessibility.html">Screen reader access</a>
+    <span class="sizes" role="group" aria-label="Text size"><button type="button" data-size="-1" aria-label="A− Smaller text">A−</button><button type="button" data-size="0" aria-label="A Normal text">A</button><button type="button" data-size="1" aria-label="A+ Larger text">A+</button></span>
+    <button type="button" id="theme" aria-pressed="false">Dark mode</button>
+    <a class="lang" lang="hi" href="hi/housing-toolkit.html">हिन्दी</a>
+  </div>
+</div></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/img/icon.svg" alt="" width="44" height="44"><span><b>Urban Knowledge Portal</b><small>National Capital Region Planning Board</small></span></a>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a class="v-tod" href="tod.html"><i></i>Transit-Oriented Development</a><a class="v-lvc" href="lvc.html"><i></i>Land Value Capture</a><a class="v-dcr" href="dcr.html"><i></i>Development Control Regulations</a><a class="v-housing on" href="housing.html"><i></i>Affordable Housing</a>
+    <a href="compare.html">Compare States</a>
+    <a href="cases.html">Case studies</a>
+    <a href="region.html">Region map</a>
+    <a class="srch" href="search.html"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l5 5"/></svg>Search</a>
+  </nav>
+</div></header>
+
+<div class="linebar"><div class="wrap">
+  <a class="lname" href="housing.html">Affordable Housing</a>
+  <ol class="stops"><li class=""><a href="housing.html"><i></i>Primer</a></li><li class=""><a href="housing-dashboard.html"><i></i>Dashboard</a></li><li class="here"><a href="housing-toolkit.html" aria-current="page"><i></i>Toolkit</a></li><li class=""><a href="housing-documents.html"><i></i>Documents</a></li></ol>
+</div></div>
+<main id="main" tabindex="-1">
+
+
+<div class="phead"><div class="wrap"><h1>Tools for affordable housing</h1><p class="lede">Three quick checks: who qualifies, what they can afford, and whether a project can deliver it.</p></div></div>
+<section id="eligible" style="padding-top:0"><div class="wrap"><h2>PMAY-U 2.0 eligibility check</h2><div class="tool" style="margin-top:18px"><div class="fields" id="elf"><label class="f" for="hi">Annual household income, ₹<input id="hi" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="280000"></label><label class="f" for="ho">Does anyone in the family own a pucca house in India?<select id="ho"><option value="0">No</option><option value="1">Yes</option></select></label><label class="f" for="hb">Any housing scheme benefit in the last 20 years?<select id="hb"><option value="0">No</option><option value="1">Yes</option></select></label></div><div class="res" id="elo" aria-live="polite"></div></div><p class="src">A guide only. The urban local body decides eligibility.<sup class="cite"><a href="references.html#pmayg" title="Ministry of Housing and Urban Affairs, Operational Guidelines of PMAY-U 2.0">[20]</a><a href="references.html#pmayi" title="Press Information Bureau, PMAY-U 2.0 components and income criteria (background note)">[23]</a></sup></p></div></section>
+<section id="afford" class="band"><div class="wrap"><h2>What a household can afford</h2><div class="tool" style="margin-top:18px"><div class="fields" id="aff"><label class="f" for="am">Monthly household income, ₹<input id="am" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="40000"></label><label class="f" for="as">Share of income for the instalment, %<input id="as" type="number" inputmode="decimal" min="1" max="80" step="any" value="30"></label><label class="f" for="ar">Loan interest, % a year<input id="ar" type="number" inputmode="decimal" min="0" max="30" step="any" value="8.5"></label><label class="f" for="at">Loan period, years<input id="at" type="number" inputmode="decimal" min="1" max="40" step="any" value="20"></label><label class="f" for="ad">Own savings, ₹<input id="ad" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="200000"></label><label class="f" for="az">Home size, sq m carpet area<input id="az" type="number" inputmode="decimal" min="10" max="300" step="any" value="45"></label></div><div class="res" id="affo" style="background:var(--panel)" aria-live="polite"></div></div></div></section>
+<section id="viable"><div class="wrap"><h2>Project viability with affordable homes</h2><p class="prose" style="margin-top:8px">Compares the same project with and without the concession on purchasable floor space. All values are examples; replace them with your own.</p><div class="tool"><div class="fields" id="vif"><label class="f" for="va">Plot area, sq m<input id="va" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="10000"></label><label class="f" for="vb">Base FAR, free<input id="vb" type="number" inputmode="decimal" min="0" max="10" step="any" value="2"></label><label class="f" for="vf">Total FAR built<input id="vf" type="number" inputmode="decimal" min="0.1" max="12" step="any" value="4"></label><label class="f" for="vs">Affordable share of floor area, %<input id="vs" type="number" inputmode="decimal" min="0" max="100" step="any" value="15"></label><label class="f" for="vl">Land price, ₹ per sq m of plot<input id="vl" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="40000"></label><label class="f" for="vc">Circle rate, ₹ per sq m<input id="vc" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="30000"></label><label class="f" for="vk">Construction, ₹ per sq m<input id="vk" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="32000"></label><label class="f" for="vm">Market sale price, ₹ per sq m<input id="vm" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="70000"></label><label class="f" for="vp">Affordable sale price, ₹ per sq m<input id="vp" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="35000"></label><label class="f" for="vo">Finance, marketing and overheads, % of cost<input id="vo" type="number" inputmode="decimal" min="0" max="100" step="any" value="20"></label></div><div class="res" id="vio" aria-live="polite"></div></div><p class="src">Without the package, extra floor space is priced at 40% of circle rate. With it, the price is 25%, halved for the affordable part. Taxes and pace of sales are not modelled.<sup class="cite"><a href="references.html#todg" title="National Capital Region Planning Board, Model Transit-Oriented Development Guidelines for NCR, Version 9.0 (draft for consultation)">[1]</a></sup></p><p><a class="btn fill" href="housing-documents.html">Next stop: Documents</a></p></div></section>
+
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div class="fid"><b>National Capital Region Planning Board</b><p>Ministry of Housing and Urban Affairs, Government of India</p><p><a href="https://ncrpb.nic.in/" rel="noopener">ncrpb.nic.in</a></p></div>
+    <div><h2>Knowledge areas</h2><ul><li><a href="tod.html">Transit-Oriented Development</a></li><li><a href="lvc.html">Land Value Capture</a></li><li><a href="dcr.html">Development Control Regulations</a></li><li><a href="housing.html">Affordable Housing</a></li></ul></div>
+    <div><h2>Use the portal</h2><ul><li><a href="compare.html">Compare States</a></li><li><a href="cases.html">Case studies</a></li><li><a href="region.html">Region map</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="references.html">References</a></li><li><a href="data.html">Open data</a></li></ul></div>
+    <div><h2>About and policies</h2><ul><li><a href="about.html">About the portal</a></li><li><a href="accessibility.html">Accessibility statement</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms, copyright and linking</a></li><li><a href="content-policy.html">Content and review policy</a></li><li><a href="feedback.html">Feedback and contact</a></li><li><a href="sitemap.html">Sitemap</a></li></ul></div>
+  </div>
+  <p class="fnote">Content is owned and maintained by the National Capital Region Planning Board. Last updated: <time datetime="2026-12-29">29 December 2026</time>. Pictures of station areas and cities are illustrations, not photographs.</p>
+</div></footer>
+
+<script src="assets/js/portal.js"></script>
+<script src="assets/js/charts.js"></script>
+<script src="assets/js/tools.js"></script>
+</body></html>

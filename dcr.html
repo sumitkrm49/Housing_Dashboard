@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Development Control Regulations | NCRPB Urban Knowledge Portal</title>
+<meta name="description" content="Floor area ratio, setbacks, height and parking in the NCR States, explained with an interactive building envelope.">
+<meta name="date" content="2026-12-29">
+<meta property="og:title" content="Development Control Regulations"><meta property="og:description" content="Floor area ratio, setbacks, height and parking in the NCR States, explained with an interactive building envelope."><meta property="og:type" content="website">
+<link rel="alternate" hreflang="hi" href="hi/dcr.html">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/portal.css">
+
+<script src="assets/js/site-config.js"></script>
+<script src="assets/js/theme.js"></script>
+</head>
+<body class="v-dcr p-dcr" data-root="">
+<a class="skip" href="#main">Skip to main content</a>
+<div id="review" class="review" hidden>Review build. This portal is awaiting approval and is not yet an official NCRPB publication.</div>
+<div class="gov"><div class="wrap">
+  <span class="gov-id">Ministry of Housing and Urban Affairs, Government of India</span>
+  <div class="gov-tools">
+    <a href="accessibility.html">Screen reader access</a>
+    <span class="sizes" role="group" aria-label="Text size"><button type="button" data-size="-1" aria-label="A− Smaller text">A−</button><button type="button" data-size="0" aria-label="A Normal text">A</button><button type="button" data-size="1" aria-label="A+ Larger text">A+</button></span>
+    <button type="button" id="theme" aria-pressed="false">Dark mode</button>
+    <a class="lang" lang="hi" href="hi/dcr.html">हिन्दी</a>
+  </div>
+</div></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/img/icon.svg" alt="" width="44" height="44"><span><b>Urban Knowledge Portal</b><small>National Capital Region Planning Board</small></span></a>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a class="v-tod" href="tod.html"><i></i>Transit-Oriented Development</a><a class="v-lvc" href="lvc.html"><i></i>Land Value Capture</a><a class="v-dcr on" href="dcr.html" aria-current="page"><i></i>Development Control Regulations</a><a class="v-housing" href="housing.html"><i></i>Affordable Housing</a>
+    <a href="compare.html">Compare States</a>
+    <a href="cases.html">Case studies</a>
+    <a href="region.html">Region map</a>
+    <a class="srch" href="search.html"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l5 5"/></svg>Search</a>
+  </nav>
+</div></header>
+
+<div class="linebar"><div class="wrap">
+  <a class="lname" href="dcr.html">Development Control Regulations</a>
+  <ol class="stops"><li class="here"><a href="dcr.html" aria-current="page"><i></i>Primer</a></li><li class=""><a href="dcr-dashboard.html"><i></i>Dashboard</a></li><li class=""><a href="dcr-toolkit.html"><i></i>Toolkit</a></li><li class=""><a href="dcr-documents.html"><i></i>Documents</a></li></ol>
+</div></div>
+<main id="main" tabindex="-1">
+
+
+<div class="phead"><div class="wrap"><h1>The rules that shape every street</h1><p class="lede">Floor space, coverage, setbacks, height and parking decide what gets built and how it feels to walk past.</p></div></div>
+<div class="wrap with-toc"><div class="toc" role="navigation" aria-label="On this page"><ol><li><a href="#what">What the rules control</a></li><li><a href="#envelope">The building envelope</a></li><li><a href="#setbacks">Setbacks</a></li><li><a href="#parking">Parking</a></li><li><a href="#gates">Thresholds</a></li><li><a href="#height">Height and air rights</a></li></ol></div><div>
+<section id="what"><div class="prose"><h2>What the rules control</h2>
+<p>Development control regulations (DCR) set how much can be built on a plot, how tall, how far from the street, and with how much parking. Every building in a city is a product of them, and so is every street.</p>
+<p>In the National Capital Region these rules are made by four governments. A developer, an architect or a home buyer who crosses a State line meets a different floor area ratio, a different parking norm and a different set of charges.</p>
+</div><div class="panel" style="margin-top:20px"><h3>Floor space allowed for group housing, by State</h3><p class="note">Maximum FAR under general rules and inside a TOD zone<sup class="cite"><a href="references.html#dash" title="National Capital Region Planning Board, ToD vs Non-ToD Feasibility Dashboard, V4.3">[4]</a><a href="references.html#pibtod" title="Press Information Bureau, Policy for TOD in MPD-2021 and Regulations for TOD and Charges, 2026, NCT of Delhi">[10]</a></sup></p><div data-chart="far"></div></div></section>
+<section id="envelope"><div class="split"><div><div class="prose"><h2>The building envelope</h2>
+<p>Four numbers shape a building: floor area ratio, ground coverage, setbacks and height. Change them and watch the building respond.</p>
+</div><div class="fields" style="grid-template-columns:1fr"><label class="f" for="ea">Plot area, sq m<output id="eao"></output><input type="range" id="ea" min="200" max="10000" step="100" value="2000"></label><label class="f" for="ef">Floor area ratio<output id="efo"></output><input type="range" id="ef" min="0.5" max="7" step="0.25" value="4"></label><label class="f" for="ec">Ground coverage, %<output id="eco"></output><input type="range" id="ec" min="20" max="80" step="5" value="40"></label></div></div>
+<div class="panel"><svg id="env" viewBox="0 0 520 440" role="img" aria-label="Drawing of the plot and building"></svg><p id="envt" aria-live="polite" style="margin:8px 0 0"></p></div></div></section>
+<section id="setbacks"><div class="split even"><div class="prose"><h2>Setbacks and the street edge</h2>
+<p>A deep front setback behind a compound wall gives the pedestrian a blank, unshaded edge and pushes shops and doors away from the footpath. In transit zones the Model TOD Guidelines reduce setbacks, remove compound walls and ask for active frontage at ground level<sup class="cite"><a href="references.html#todg" title="National Capital Region Planning Board, Model Transit-Oriented Development Guidelines for NCR, Version 9.0 (draft for consultation)">[1]</a></sup>. Fire access, light and ventilation standards still apply.</p>
+</div><div class="scroll"><table><caption>Minimum setbacks in a transit zone, metres</caption><thead><tr><th>Plot area</th><th class="n">Front</th><th class="n">Rear</th><th class="n">Each side</th></tr></thead><tbody><tr><th scope="row">Below 200 sq m</th><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr><tr><th scope="row">200–500 sq m</th><td class="n">2</td><td class="n">2</td><td class="n">1</td></tr><tr><th scope="row">500–1,000 sq m</th><td class="n">3</td><td class="n">3</td><td class="n">2</td></tr><tr><th scope="row">Above 1,000 sq m</th><td class="n">6</td><td class="n">4</td><td class="n">4</td></tr></tbody></table><p class="src">Model TOD Guidelines, clause 11.5.4<sup class="cite"><a href="references.html#todg" title="National Capital Region Planning Board, Model Transit-Oriented Development Guidelines for NCR, Version 9.0 (draft for consultation)">[1]</a></sup></p></div></div></section>
+<section id="parking"><div class="split"><div class="prose"><h2>Parking: from minimum to maximum</h2>
+<p>Most building rules demand a minimum number of parking spaces. More parking brings more driving, and it uses land beside the station to store cars. In a transit zone the rule is reversed: parking has a ceiling, normally up to half of what would apply outside, and no floor<sup class="cite"><a href="references.html#todg" title="National Capital Region Planning Board, Model Transit-Oriented Development Guidelines for NCR, Version 9.0 (draft for consultation)">[1]</a></sup>.</p>
+<p>On-street parking is not allowed within about 100 metres of the station, apart from loading and accessible drop-off. Emergency access, accessible parking and loading bays are protected.</p>
+</div><div class="panel"><h3>Parking required per 100 sq m of floor area</h3><p class="note">Equivalent car spaces, group housing<sup class="cite"><a href="references.html#dash" title="National Capital Region Planning Board, ToD vs Non-ToD Feasibility Dashboard, V4.3">[4]</a></sup></p><div data-chart="ecs"></div></div></div></section>
+<section id="gates"><div class="prose"><h2>Why thresholds matter</h2>
+<p>A generous FAR has no effect if few plots qualify for it. When extra floor space is limited to large plots on wide roads, almost no plot in an existing town benefits, because most stand on roads of 9 metres or less. The guidelines therefore make the entitlement available to every plot in the zone, subject to access, fire and environmental requirements<sup class="cite"><a href="references.html#todg" title="National Capital Region Planning Board, Model Transit-Oriented Development Guidelines for NCR, Version 9.0 (draft for consultation)">[1]</a></sup>.</p>
+</div></section>
+<section id="height"><div class="prose"><h2>Height and air rights</h2>
+<p>Height follows the width of the abutting road. The guidelines set no separate cap in transit zones and advise against granting &quot;additional floors&quot;, which lenders and valuers cannot assess as they can FAR<sup class="cite"><a href="references.html#todg" title="National Capital Region Planning Board, Model Transit-Oriented Development Guidelines for NCR, Version 9.0 (draft for consultation)">[1]</a></sup>. Airport, heritage and defence restrictions continue to apply.</p>
+<p>Development above stations and depots needs its own air-rights scheme covering structure, evacuation, passenger movement and maintenance.</p>
+</div><p class="btns"><a class="btn fill" href="dcr-dashboard.html">Next stop: Dashboard</a><a class="btn" href="compare.html">Compare States</a></p></section>
+</div></div><script type="application/json" id="d-states">[{"id":"delhi","name":"Delhi","base":2,"max":2,"tod":5,"ecs":1.15,"todEcs":1,"appr":12,"todAppr":2,"stamp":7,"zone":"500 m each side of Metro corridors; 500 m radius around RRTS and railway stations","plot":"2,000 sq m on an 18 m road","price":"One TOD charge (₹10,000 per sq m of floor area to FAR 4.0), then 20% of circle rate","mix":"At least 65% of FAR as homes","law":"TOD policy in MPD-2021; TOD and Charges Regulations, 2026","status":"Notified","refs":"[@pibtod;dda;dash]"},{"id":"haryana","name":"Haryana","base":1.75,"max":3,"tod":3.5,"ecs":1.85,"todEcs":1.22,"appr":12,"todAppr":12,"stamp":7,"zone":"FAR 3.5 within 500 m; FAR 2.5 from 500 to 800 m","plot":"See policy","price":"Pro rata on external development charges (estimate)","mix":"See policy","law":"TOD Policy, 2016; Haryana Building Code, 2017","status":"Notified (metro corridors)","refs":"[@dash;edc]"},{"id":"rajasthan","name":"Rajasthan","base":2,"max":2,"tod":null,"ecs":1.3,"todEcs":null,"appr":12,"todAppr":null,"stamp":8.2,"zone":"About 800 m around stations, as reported for Jaipur","plot":"Not available","price":"Betterment levy at 20% of reserve rate, 40% in the premium band","mix":"Mixed use","law":"State TOD policy reported in late 2025; not confirmed for the NCR districts","status":"To be confirmed","refs":"[@rajtod;rajbl;dash]"},{"id":"up","name":"Uttar Pradesh","base":1.5,"max":5.25,"tod":5.25,"ecs":1.3,"todEcs":1,"appr":12,"todAppr":12,"stamp":8,"zone":"1.5 km around RRTS stations; 500 m along metro lines","plot":"Depends on road width","price":"40% of circle rate; 80% for premium FAR outside the zone","mix":"Mixed use","law":"TOD Policy, 2022; Model Building Bye-laws, 2025","status":"Notified","refs":"[@upzone;uptod;upbbl;dash]"},{"id":"model","name":"Model for NCR","base":2,"max":null,"tod":7,"todMin":4,"ecs":null,"todEcs":null,"appr":null,"todAppr":1.5,"stamp":null,"zone":"500–800 m, one undivided zone","plot":"No minimum plot size or road width","price":"Not more than 40% of circle rate, or half the rate charged outside","mix":"Any proportion, tested as a complete neighbourhood","law":"Model TOD Guidelines, Version 9.0","status":"Draft for consultation","refs":"[@todg]"}]</script>
+
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div class="fid"><b>National Capital Region Planning Board</b><p>Ministry of Housing and Urban Affairs, Government of India</p><p><a href="https://ncrpb.nic.in/" rel="noopener">ncrpb.nic.in</a></p></div>
+    <div><h2>Knowledge areas</h2><ul><li><a href="tod.html">Transit-Oriented Development</a></li><li><a href="lvc.html">Land Value Capture</a></li><li><a href="dcr.html">Development Control Regulations</a></li><li><a href="housing.html">Affordable Housing</a></li></ul></div>
+    <div><h2>Use the portal</h2><ul><li><a href="compare.html">Compare States</a></li><li><a href="cases.html">Case studies</a></li><li><a href="region.html">Region map</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="references.html">References</a></li><li><a href="data.html">Open data</a></li></ul></div>
+    <div><h2>About and policies</h2><ul><li><a href="about.html">About the portal</a></li><li><a href="accessibility.html">Accessibility statement</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms, copyright and linking</a></li><li><a href="content-policy.html">Content and review policy</a></li><li><a href="feedback.html">Feedback and contact</a></li><li><a href="sitemap.html">Sitemap</a></li></ul></div>
+  </div>
+  <p class="fnote">Content is owned and maintained by the National Capital Region Planning Board. Last updated: <time datetime="2026-12-29">29 December 2026</time>. Pictures of station areas and cities are illustrations, not photographs.</p>
+</div></footer>
+
+<script src="assets/js/portal.js"></script>
+<script src="assets/js/charts.js"></script>
+<script src="assets/js/tools.js"></script>
+</body></html>

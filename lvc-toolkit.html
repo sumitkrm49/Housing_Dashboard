@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>LVC toolkit | NCRPB Urban Knowledge Portal</title>
+<meta name="description" content="Estimate the impact fee and betterment cess on a property by distance from the station and year.">
+<meta name="date" content="2026-12-29">
+<meta property="og:title" content="LVC toolkit"><meta property="og:description" content="Estimate the impact fee and betterment cess on a property by distance from the station and year."><meta property="og:type" content="website">
+<link rel="alternate" hreflang="hi" href="hi/lvc-toolkit.html">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/portal.css">
+
+<script src="assets/js/site-config.js"></script>
+<script src="assets/js/theme.js"></script>
+</head>
+<body class="v-lvc p-lvc-toolkit" data-root="">
+<a class="skip" href="#main">Skip to main content</a>
+<div id="review" class="review" hidden>Review build. This portal is awaiting approval and is not yet an official NCRPB publication.</div>
+<div class="gov"><div class="wrap">
+  <span class="gov-id">Ministry of Housing and Urban Affairs, Government of India</span>
+  <div class="gov-tools">
+    <a href="accessibility.html">Screen reader access</a>
+    <span class="sizes" role="group" aria-label="Text size"><button type="button" data-size="-1" aria-label="A− Smaller text">A−</button><button type="button" data-size="0" aria-label="A Normal text">A</button><button type="button" data-size="1" aria-label="A+ Larger text">A+</button></span>
+    <button type="button" id="theme" aria-pressed="false">Dark mode</button>
+    <a class="lang" lang="hi" href="hi/lvc-toolkit.html">हिन्दी</a>
+  </div>
+</div></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/img/icon.svg" alt="" width="44" height="44"><span><b>Urban Knowledge Portal</b><small>National Capital Region Planning Board</small></span></a>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a class="v-tod" href="tod.html"><i></i>Transit-Oriented Development</a><a class="v-lvc on" href="lvc.html"><i></i>Land Value Capture</a><a class="v-dcr" href="dcr.html"><i></i>Development Control Regulations</a><a class="v-housing" href="housing.html"><i></i>Affordable Housing</a>
+    <a href="compare.html">Compare States</a>
+    <a href="cases.html">Case studies</a>
+    <a href="region.html">Region map</a>
+    <a class="srch" href="search.html"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l5 5"/></svg>Search</a>
+  </nav>
+</div></header>
+
+<div class="linebar"><div class="wrap">
+  <a class="lname" href="lvc.html">Land Value Capture</a>
+  <ol class="stops"><li class=""><a href="lvc.html"><i></i>Primer</a></li><li class=""><a href="lvc-dashboard.html"><i></i>Dashboard</a></li><li class="here"><a href="lvc-toolkit.html" aria-current="page"><i></i>Toolkit</a></li><li class=""><a href="lvc-documents.html"><i></i>Documents</a></li></ol>
+</div></div>
+<main id="main" tabindex="-1">
+
+
+<div class="phead"><div class="wrap"><h1>Value capture estimator</h1><p class="lede">See what a property would pay under the proposed rates, and how the money would be shared.</p></div></div>
+<section style="padding-top:0"><div class="wrap"><div class="tool"><div class="fields" id="lvcf"><label class="f" for="lr">Where is the property?<select id="lr"><option value="belt">Influence belt, 0.8–2 km</option><option value="zone">TOD zone, within 500–800 m</option><option value="out">Beyond 2 km</option></select></label>
+<label class="f" for="lk">What kind of property?<select id="lk"><option value="home">Existing home, owner-occupied</option><option value="com">Existing commercial, vacant or underused</option><option value="new">New development</option><option value="aff">New affordable, mixed-use or IT development</option></select></label>
+<label class="f" for="lt">Annual property tax, ₹<input id="lt" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="12000"></label><label class="f" for="la">New floor area charged, sq ft<input id="la" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="10000"></label><label class="f" for="ly">Years since notification<input id="ly" type="number" inputmode="decimal" min="0" max="40" step="any" value="2"></label></div><div class="res" id="lvco" aria-live="polite"></div></div>
+<p class="src">In the TOD zone the impact fee applies only to purchased floor space, so enter that area alone. Rates are indicative and are to be fixed by each State.<sup class="cite"><a href="references.html#lvcg" title="National Capital Region Planning Board, Model Land Value Capture (LVC) Guidelines, Version 5.0 (draft for consultation)">[2]</a></sup></p></div></section>
+<section class="band"><div class="wrap split even"><div><h2>Before notifying: eight checks</h2><ol class="seq"><li>Legal power to levy the fee and the cess, confirmed by the Law Department</li><li>Land identified for the transit operator, with a monetisation plan</li><li>Actual rise in land value estimated for this corridor</li><li>Developer margin inside the zone still clearly better than outside</li><li>Gap between circle rate and market price measured</li><li>Revenue shares fixed and escrow account open</li><li>Investor interest tested before pledging the stream</li><li>No double counting with land sales, tolls or user charges</li></ol><p class="src">Model LVC Guidelines, Annexure C<sup class="cite"><a href="references.html#lvcg" title="National Capital Region Planning Board, Model Land Value Capture (LVC) Guidelines, Version 5.0 (draft for consultation)">[2]</a></sup></p></div>
+<div><h2>Templates</h2><ul class="doclist"><li><div><h3><a href="assets/docs/Model_LVC_Guidelines_for_NCR_v5.0.pdf#page=18">Rate card for a State to fill in</a></h3><p>Annexure B, page 18</p></div></li><li><div><h3><a href="assets/docs/Model_LVC_Guidelines_for_NCR_v5.0.pdf#page=20">Responsibility matrix by department</a></h3><p>Annexure D, page 20</p></div></li><li><div><h3><a href="assets/docs/Model_LVC_Guidelines_for_NCR_v5.0.pdf#page=23">Draft Government Order</a></h3><p>Page 23</p></div></li></ul><a class="btn fill" href="lvc-documents.html" style="margin-top:20px">Next stop: Documents</a></div></div></section>
+
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div class="fid"><b>National Capital Region Planning Board</b><p>Ministry of Housing and Urban Affairs, Government of India</p><p><a href="https://ncrpb.nic.in/" rel="noopener">ncrpb.nic.in</a></p></div>
+    <div><h2>Knowledge areas</h2><ul><li><a href="tod.html">Transit-Oriented Development</a></li><li><a href="lvc.html">Land Value Capture</a></li><li><a href="dcr.html">Development Control Regulations</a></li><li><a href="housing.html">Affordable Housing</a></li></ul></div>
+    <div><h2>Use the portal</h2><ul><li><a href="compare.html">Compare States</a></li><li><a href="cases.html">Case studies</a></li><li><a href="region.html">Region map</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="references.html">References</a></li><li><a href="data.html">Open data</a></li></ul></div>
+    <div><h2>About and policies</h2><ul><li><a href="about.html">About the portal</a></li><li><a href="accessibility.html">Accessibility statement</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms, copyright and linking</a></li><li><a href="content-policy.html">Content and review policy</a></li><li><a href="feedback.html">Feedback and contact</a></li><li><a href="sitemap.html">Sitemap</a></li></ul></div>
+  </div>
+  <p class="fnote">Content is owned and maintained by the National Capital Region Planning Board. Last updated: <time datetime="2026-12-29">29 December 2026</time>. Pictures of station areas and cities are illustrations, not photographs.</p>
+</div></footer>
+
+<script src="assets/js/portal.js"></script>
+<script src="assets/js/charts.js"></script>
+<script src="assets/js/tools.js"></script>
+</body></html>
